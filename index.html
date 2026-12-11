@@ -1,1 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GOEST COFFEE — Kopi segar, diseduh pelan</title>
+<meta name="description" content="GOEST COFFEE: kopi susu, manual brew, dan camilan hangat. Lihat menu dan pesan lewat WhatsApp.">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="nav" id="top">
+  <a class="brand" href="#top"><img src="assets/logo.svg" alt="" width="34" height="34"><span>GOEST COFFEE</span></a>
+  <button class="burger" id="burger" aria-label="Buka menu navigasi" aria-expanded="false"><span></span><span></span></button>
+  <nav id="nav" aria-label="Navigasi utama">
+    <a href="#menu">Menu</a><a href="#cerita">Cerita</a><a href="#kunjungi">Kunjungi</a>
+    <a class="btn btn-sm" href="#menu">Pesan</a>
+  </nav>
+</header>
 
+<main>
+<section class="hero">
+  <div class="hero-text">
+    <h1>Kopi yang<br>diseduh pelan,<br>diminum santai.</h1>
+    <p>Biji pilihan dari petani Nusantara, disangrai medium dan diracik langsung di depanmu. Mampir sebentar, tinggal lebih lama.</p>
+    <div class="actions">
+      <a class="btn" href="#menu">Lihat menu</a>
+      <a class="btn btn-ghost" href="#kunjungi">Cari lokasi</a>
+    </div>
+  </div>
+  <img class="hero-img" src="assets/hero.svg" alt="Secangkir kopi hangat dengan uap dan biji kopi" width="560" height="560">
+</section>
+
+<section class="strip" aria-label="Keunggulan">
+  <p><strong>Biji lokal</strong> Gayo, Flores, Kintamani</p>
+  <p><strong>Sangrai mingguan</strong> selalu segar</p>
+  <p><strong>Buka tiap hari</strong> 07.00–22.00</p>
+</section>
+
+<section class="section" id="menu">
+  <h2>Menu kami</h2>
+  <p class="lead">Ketuk kategori untuk menyaring, lalu tambahkan ke pesanan.</p>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div class="grid" id="grid" aria-live="polite"></div>
+</section>
+
+<section class="section story" id="cerita">
+  <div>
+    <h2>Dari satu gerobak kecil</h2>
+    <p>GOEST berawal dari gerobak kopi di pojok kampus. Kami percaya kopi enak tidak perlu rumit: biji yang baik, air yang tepat, dan waktu yang cukup.</p>
+    <p>Sekarang kami masih menyeduh dengan cara yang sama. Setiap cangkir dibuat satu per satu, tanpa buru-buru.</p>
+  </div>
+  <ul class="facts">
+    <li><b>2019</b> pertama buka</li>
+    <li><b>12</b> petani mitra</li>
+    <li><b>6 hari</b> maksimal dari sangrai ke cangkir</li>
+  </ul>
+</section>
+
+<section class="section visit" id="kunjungi">
+  <h2>Kunjungi kami</h2>
+  <div class="visit-grid">
+    <div>
+      <h3>Alamat</h3>
+      <p>Jl. Kopi Raya No. 10<br>Kota Anda, Indonesia</p>
+      <h3>Jam buka</h3>
+      <p>Senin–Jumat 07.00–22.00<br>Sabtu–Minggu 08.00–23.00</p>
+      <h3>Kontak</h3>
+      <p><a href="https://wa.me/6281234567890" target="_blank" rel="noopener">WhatsApp 0812-3456-7890</a><br>
+      <a href="https://instagram.com/goestcoffee" target="_blank" rel="noopener">@goestcoffee</a></p>
+    </div>
+    <form class="note" id="noteForm">
+      <label for="nama">Nama</label>
+      <input id="nama" name="nama" autocomplete="name" required>
+      <label for="pesan">Pesan atau reservasi</label>
+      <textarea id="pesan" rows="4" required placeholder="Contoh: meja untuk 4 orang, Sabtu jam 16.00"></textarea>
+      <button class="btn" type="submit">Kirim lewat WhatsApp</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer><p>© <span id="year">2026</span> GOEST COFFEE. Dibuat dengan secangkir kopi.</p></footer>
+
+<aside class="cart" id="cart" hidden>
+  <div class="cart-head"><strong>Pesanan kamu</strong><button id="cartClear" class="link">Kosongkan</button></div>
+  <ul id="cartList"></ul>
+  <div class="cart-foot"><span id="cartTotal"></span><a class="btn btn-sm" id="cartSend" target="_blank" rel="noopener" href="#">Pesan via WhatsApp</a></div>
+</aside>
+
+<script src="js/main.js"></script>
+</body>
+</html>
